@@ -279,6 +279,7 @@ const setMenu = (open) => {
   toggle.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
   menu.hidden = !open;
   document.body.style.overflow = open ? 'hidden' : '';
+  document.body.classList.toggle('menu-open', open);
   if (open) nav.classList.add('is-scrolled'); else onScroll();
 };
 toggle.addEventListener('click', () => setMenu(menu.hidden));
